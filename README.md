@@ -10,3 +10,6 @@ Após revisão e merge, configurar Settings > Pages > Deploy from a branch > mai
 
 ## Validação pendente
 Revisão visual, navegação por teclado, leitor de tela, contraste e links em ambiente publicado. Revisar textos de privacidade e traduções antes do lançamento. Licença a definir.
+
+## V0.2
+Identidade editorial de jornadas, paisagem SVG provisória, mascote original do Pequenas Girafas e capa do diário hospedada no DEV Community. Artes definitivas locais e revisão visual pendentes.
