@@ -36,3 +36,25 @@ figure{margin:1rem 0}figcaption{font-size:.95rem;color:#51483d}
 footer{border-top:1px solid var(--line);font-size:.95rem}p{max-width:70ch}svg{overflow:visible}
 @media(max-width:600px){header{align-items:flex-start}nav{gap:.4rem .8rem}section{margin:2.5rem 0}.hero{padding:0;gap:1rem}}
 @media(forced-colors:active){.button,.card{border:1px solid CanvasText}}
+
+/* V0.4 — composição da página inicial */
+.brand-text{display:flex;flex-direction:column;gap:.15rem}.brand-text small{font:400 .85rem/1.4 system-ui,sans-serif;letter-spacing:0}
+.home header>a:before{width:3.5rem;height:3.5rem;border-radius:0;background:radial-gradient(circle at 74% 25%,#b84d43 0 22%,transparent 23%),linear-gradient(135deg,transparent 45%,#29251f 46% 52%,transparent 53%)}
+.home .hero{display:block;text-align:center;max-width:900px;margin:2rem auto 1rem;padding:.5rem 0}
+.home .hero h1{font-size:clamp(2rem,4.5vw,3.5rem);max-width:24ch;margin:.35em auto}
+.home .hero p{margin:.6rem auto}.home .hero .button{margin-top:.5rem}
+.home #projetos{margin:1.5rem auto 2rem;max-width:1000px}
+.home #projetos>h2{text-align:center;border:0;font-size:1.4rem}
+.home .cards{gap:1.4rem}
+.home .card{text-align:center;align-items:center;padding:0 0 1.4rem;overflow:hidden;background:linear-gradient(#fffaf3,#f8e8e7)}
+.home .card.girafas{background:linear-gradient(#fffaf3,#f8ebcb)}
+.home .card .project-cover,.home .card .project-mascot{border-radius:0;margin-bottom:.9rem;object-fit:cover}
+.home .card p,.home .card h3{margin-left:1rem;margin-right:1rem}
+.home .card .button{margin-top:auto;margin-inline:1rem}
+.institutional-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.7rem;max-width:1050px;margin:2rem auto 3rem}
+.institutional-links a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.3rem;padding:.8rem .5rem;color:var(--ink);text-decoration:none;border:1px solid transparent;border-radius:.5rem}
+.institutional-links a:hover{border-color:var(--line);background:#fffaf2}
+.institutional-links svg{width:2rem;height:2rem;color:#74503a}.institutional-links strong{font:700 1.2rem Georgia,serif}.institutional-links span{font-size:.9rem;line-height:1.4}
+nav a[aria-current=page]{font-weight:700;text-decoration-thickness:2px}
+@media(min-width:1250px){.home{background-image:linear-gradient(90deg,#faf5e9aa,#faf5e9 18%,#faf5e9 82%,#faf5e9aa),url("assets/horizonte.svg");background-size:auto,100% auto;background-repeat:no-repeat;background-position:center top,center 9rem}}
+@media(max-width:600px){.home .hero{margin-top:1rem}.institutional-links{grid-template-columns:repeat(2,minmax(0,1fr))}.home .card .project-cover{object-fit:contain}}
